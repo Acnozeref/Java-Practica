@@ -3,7 +3,7 @@
 Repositorio personal de aprendizaje de Java, organizado por temas.
 Cada tema tiene un apunte en `Conceptos/` y su código ejecutable en `src/`.
 
-**13 temas · 127 clases · 96 con `main` · JDK 21**
+**13 temas · 127 clases · 96 con `main` · JDK 25**
 
 ---
 
@@ -30,7 +30,7 @@ Cada tema tiene un apunte en `Conceptos/` y su código ejecutable en `src/`.
 | 05 | Condicionales | [tema05_condicionales.md](Conceptos/tema05_condicionales.md) | [src/tema05_condicionales](src/tema05_condicionales) | `VerificarEdad`, `Edad`, `Acceso`, `Menu` |
 | 06 | Bucles | [tema06_bucles.md](Conceptos/tema06_bucles.md) | [src/tema06_bucles](src/tema06_bucles) | `BucleFor`, `BucleWhile`, `BucleDoWhile`, `BreakContinue` |
 | 07 | Métodos | [tema07_metodos.md](Conceptos/tema07_metodos.md) | [src/tema07_metodos](src/tema07_metodos) | `MetodoBasico`, `MetodoSuma`, `MetodoSobrecarga`, `CalculadoraUsuario` |
-| 08 | Arrays | [tema08_arrays.md](Conceptos/tema08_arrays.md) | [src/tema08_arrays](src/tema08_arrays) | `ArrayBasico`, `ArrayCalculos`, `ArrayBusqueda`, `MatrizBasica`, `Integracion` |
+| 08 | Arrays | [tema08_arrays.md](Conceptos/tema08_arrays.md) | [src/tema08_arrays](src/tema08_arrays) | 10 clases: `ArrayBasico`, `ArrayCalculos`, `ArrayBusqueda`, `MatrizBasica`, `Integracion` |
 | 09 | POO | [tema09_poo.md](Conceptos/tema09_poo.md) | [src/tema09_poo](src/tema09_poo) | `Persona`, `CuentaBancaria`, `Figura`, `Empleado` + proyecto |
 | 10 | Excepciones | [tema10_excepciones.md](Conceptos/tema10_excepciones.md) | [src/tema10_excepciones](src/tema10_excepciones) | `ExcepcionesBasicas`, `UsoThrow`, `UsoThrows`, `ValidarUsuario` |
 | 11 | Framework de colecciones | [tema11_FrameworkCollection.md](Conceptos/tema11_FrameworkCollection.md) | [src/tema11_FrameworkCollection](src/tema11_FrameworkCollection) | `ArrayListPractica`, `HashSetPractica`, `HashMapPractica`, `IteratorPractica` |
@@ -115,7 +115,7 @@ En IntelliJ IDEA: abrir el archivo con `main` y pulsar ▶.
 - 13 temas documentados.
 - Todos los temas están marcados como completados.
 - El último tema es **13 — Programación funcional**.
-- El proyecto compila con JDK 21.
+- El proyecto compila con JDK 25.
 
 ---
 
